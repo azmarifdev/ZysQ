@@ -1,0 +1,26 @@
+name: Feature Request
+description: Propose a new feature or roadmap enhancement for ZysQ
+title: "[feat]: "
+labels: ["enhancement"]
+body:
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area / Slice
+      options:
+        - Foundation & UI Shell
+        - Providers & MCP Plugins
+        - Workspace, Git & PTY
+        - Linux Sandbox & Proxy
+        - Multi-Agent Orchestration & Board
+        - Diff / PR Review
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposal
+      description: Describe the feature, use case, and any design/spec references.
+    validations:
+      required: true

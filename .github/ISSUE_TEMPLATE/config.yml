@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Architecture & Roadmap Docs
+    url: https://github.com/zysbyte/ZysQ/tree/main/docs
+    about: Read the ZysQ architecture study, spec, and vertical-slice roadmap before opening an issue.
